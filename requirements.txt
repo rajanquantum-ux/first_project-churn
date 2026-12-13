@@ -5,6 +5,7 @@ numpy==2.5.1
 scikit-learn==1.9.1
 pydantic==2.14.1
 pyarrow==26.0.1
-streamlit==1.68.0
+streamlit[auth]==1.68.0
 plotly==7.2.0
 requests==2.34.2
+PyJWT[crypto]>=2.8,<3.0
